@@ -1,0 +1,15 @@
+<configs>
+
+    <insertBefore xpath="/buffs/buff[@name='buffDukeNote']/effect_group/triggered_effect[@trigger='onSelfBuffStart' and @action='PinToolbeltMessage']">
+        <triggered_effect trigger="onSelfBuffStart" action="AddBuff" buff="buffInfectionMain"/>
+    </insertBefore>
+
+    <append xpath="/buffs/buff[@name='buffInfectionMain']">
+        <effect_group name="infection floor limiter">
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="infectionCounter" operation="set" value="25.2"/>
+            <triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="infectionCounter" operation="set" value="25.2">
+                <requirement name="CVarCompare" cvar="infectionCounter" operation="LT" value="25.2"/>
+            </triggered_effect>
+        </effect_group>
+    </append>
+</configs>

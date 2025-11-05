@@ -1,0 +1,9 @@
+<xml>
+    <Name value="Incurable"/>
+    <DisplayName value="Incurable"/>
+    <Description value="A permanent infection system that never fully heals. You're always infected... just a little."/>
+    <Author value="Sladko"/>
+    <Version value="2.0.0.0"/>
+    <Website value=""/>
+    <SkipWithAntiCheat value="false"/>
+</xml>

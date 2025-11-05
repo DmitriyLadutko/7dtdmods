@@ -1,0 +1,7 @@
+<configs>
+    <set xpath="/blocks/block[@name='trapSpikesWoodMaster']/property[@name='Damage']/@value">15</set>
+    <set xpath="/blocks/block[@name='trapSpikesWoodMaster']/property[@name='Damage_received']/@value">15</set>
+
+    <set xpath="/blocks/block[@name='trapSpikesScrapIronMaster']/property[@name='Damage_received']/@value">15</set>
+    <set xpath="/blocks/block[@name='trapSpikesScrapIronMaster']/property[@name='Damage_received']/@value">15</set>
+</configs>

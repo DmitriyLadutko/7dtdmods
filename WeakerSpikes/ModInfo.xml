@@ -1,0 +1,9 @@
+<xml>
+    <Name value="WeakerSpikes"/>
+    <DisplayName value="Weaker Spikes"/>
+    <Description value="This modlet reduces the damage dealt by spike traps to make them less deadly."/>
+    <Author value="Sladko"/>
+    <Version value="2.0.0.0"/>
+    <Website value=""/>
+    <SkipWithAntiCheat value="false"/>
+</xml>
